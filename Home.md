@@ -6,7 +6,7 @@
 ## HomePage.ts
 
 ### The home page is the loading screen, which displays four different pages to go into 
-##### when the button under each image is clicked it navigates into the titled page 
+##### when the button under an image is clicked it navigates into the titled page 
 - landmarks: list of landmarks 
 - restaurants: list of restaurants
 - activities: list of activities 
