@@ -11,6 +11,6 @@
 
 ![image](https://github.com/JenniferOji/GalwayPlanner/assets/127999049/c8999b00-e0fd-46c4-bcc5-89b62adc81c1)
 
-- uses data binding to output the landmark 
+- uses data binding to output the landmark, image and description
 ![image](https://github.com/JenniferOji/GalwayPlanner/assets/127999049/b4c519ec-1f50-40a2-ace3-c006492b6907)
 
