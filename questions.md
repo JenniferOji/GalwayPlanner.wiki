@@ -1,4 +1,4 @@
-# ItineraryPage 
+# QuestionsPage 
 
 ##### asks a few questions to save to storage to create itinerary 
 ## Output Screen 
