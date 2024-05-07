@@ -8,7 +8,7 @@
 
 - based on the data (from storage of myStatus (2, 3, 4, 5)), it outputs certain content
 - so if you choose historical (myStatus) for question 1 it will fall into the myStatus 'if' statement and compare if the value stored was 'historical' or 'natural'
-- based on the if statement it falls into, it then generates a random number to output certain content so that the itinerary page isnt static and changes based on input 
+- based on what 'if' statement it falls into, it generates a random number and outputs certain content corresponding to that number so that the itinerary page isn't static and changes each time or with a different input
 
 ![image](https://github.com/JenniferOji/GalwayPlanner/assets/127999049/c8999b00-e0fd-46c4-bcc5-89b62adc81c1)
 
