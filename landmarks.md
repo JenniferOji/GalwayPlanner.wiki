@@ -7,7 +7,7 @@
 
 ## Landmarks.ts
 - reads data from an external json url and populates the landmarks array
-- The home page.html is populated using data binding
+- The landmarks.html is populated using data binding 
 - Based based of the name bound in the html page, it outputs a corresponding image from a local older 
 
 ![image](https://github.com/JenniferOji/GalwayPlanner/assets/127999049/83dc98ea-d8ad-48b5-8c75-ead58c49fdcb)
