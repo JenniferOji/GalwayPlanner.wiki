@@ -16,7 +16,7 @@
 ![image](https://github.com/JenniferOji/GalwayPlanner/assets/127999049/3fa4e79a-47af-4223-a92d-834f3ba242d6)
 
 - here you can see the binding: it takes the place.name of the landmark as a parameter in the method to display the output 
-- If 'the'see more' button is clicked, it will check if the contents is hidden or not; if hidden, it will show an expanded description of the landmark, and the button will change to say 'see less', When the button is pressed again, it will check if the contents is displayed, and if it are, it will hide the content
+- If the 'see more' button is clicked, it will check if the contents is hidden or not; if hidden, it will show an expanded description of the landmark, and the button will change to say 'see less', When the button is pressed again, it will check if the contents is displayed, and if it are, it will hide the content
 - There is also have a navigation component at the top of the page with icons to navigate to the other pages easier 
 
 ![image](https://github.com/JenniferOji/GalwayPlanner/assets/127999049/e93caed7-f59a-4d83-bdbd-dcef8cd888d8)
