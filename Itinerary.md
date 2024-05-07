@@ -4,6 +4,8 @@
 - when the page is opened, it gets the data stored in the questions page 
 ![image](https://github.com/JenniferOji/GalwayPlanner/assets/127999049/0fa4b52b-d5e0-430f-a48d-df280a12b8d3)
 
+![image](https://github.com/JenniferOji/GalwayPlanner/assets/127999049/e902f9f1-230f-4930-8bd7-7be9e7c9a392)
+
 - based on the data (from storage of myStatus (2, 3, 4, 5)), it outputs certain content
 - so if you choose historical (myStatus) for question 1 it will fall into the myStatus 'if' statement and compare if the value stored was 'historical' or 'natural'
 - based on the if statement it falls into, it then generates a random number to output certain content so that the itinerary page isnt static and changes based on input 
