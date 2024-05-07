@@ -1,10 +1,14 @@
-# Landmarks Page
+Landmarks Page
 
 ![image](https://github.com/JenniferOji/GalwayPlanner/assets/127999049/83dc98ea-d8ad-48b5-8c75-ead58c49fdcb)
 
-- reads data from an external json url and populates the landmarks array
-- the homePage.html is populated using data binding
-- based of the name bound in the html page it outputs a corresponding image rom a local older 
+reads data from an external json url and populates the landmarks array
+The home page.html is populated using data binding
+Based based of the name bound in the html page, it outputs a corresponding image from a local older 
 
 ![image](https://github.com/JenniferOji/GalwayPlanner/assets/127999049/3fa4e79a-47af-4223-a92d-834f3ba242d6)
-- using the browser plugin to open a review sight based on the bound name in the Landmarks.html page
+using the browser plugin to open a review sight based on the bound name in the Landmarks.html page
+
+![image](https://github.com/JenniferOji/GalwayPlanner/assets/127999049/e93caed7-f59a-4d83-bdbd-dcef8cd888d8)
+- here you can see the binding
+- If 'the'see more' button is clicked, it will check if the contents is hidden or not; if hidden, it will show an expanded description of the landmark, and the button will change to say 'see less', When the button is pressed again, it will check if the contents is displayed, and if it are, it will hide the content
