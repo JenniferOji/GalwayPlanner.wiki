@@ -11,6 +11,7 @@
 - restaurants: list of restaurants
 - activities: list of activities 
 - questions: to create itinerary
+- the images come from a local folder in the project 
 
 ![Screenshot: 2024-05-07 222511](https://github.com/JenniferOji/GalwayPlanner/assets/127999049/e1791e9c-c7cd-415d-b88a-e72494f766de)
 
