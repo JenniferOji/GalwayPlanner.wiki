@@ -1,4 +1,6 @@
 ## Output screen 
+##### use the buttons to navigate to you desired page 
+
 ![image](https://github.com/JenniferOji/GalwayPlanner/assets/127999049/baa71408-c504-4da2-afc8-139ee8ffd4b5)
 
 ## TabsNavComponent.html
