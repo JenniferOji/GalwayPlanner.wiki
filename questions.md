@@ -4,10 +4,11 @@
 
 ## Itineray.html
 - asking questions storing the radio button values 
+- uses two way data-binding under the name status(2,3,4,5) to store the value chosen in the radio
+
 ![image](https://github.com/JenniferOji/GalwayPlanner/assets/127999049/c5799e4f-b210-4014-80c9-25649fdcca6a)
 
 
 ## Itinerary.ts 
-- uses two way data-binding under the name status(2,3,4,5) to store the value chosen in the radio
 ![image](https://github.com/JenniferOji/GalwayPlanner/assets/127999049/f894b268-142a-4219-9c50-1ffa1ba99816)
 
