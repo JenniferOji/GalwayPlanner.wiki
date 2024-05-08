@@ -1,4 +1,4 @@
-##### asks a few questions to save to storage to create itinerary 
+##### answer all questions and press the button 'create itinerary' at the end of the page to show your personalized itinerary
 ## Output Screen 
 ![image](https://github.com/JenniferOji/GalwayPlanner/assets/127999049/ba6ad8d6-4b59-4965-881c-52a2a2fc0672)
 
