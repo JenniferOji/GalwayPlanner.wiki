@@ -4,7 +4,7 @@
 
 ## Itineray.html
 - asking questions storing the radio button values 
-- uses two way data-binding under the name status(2,3,4,5) to store the value chosen in the radio
+- uses two way data-binding under the name myStatus(2,3,4,5) to store the value of the chosen radio button
 
 ![image](https://github.com/JenniferOji/GalwayPlanner/assets/127999049/c5799e4f-b210-4014-80c9-25649fdcca6a)
 
