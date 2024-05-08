@@ -4,7 +4,7 @@
 
 ![image](https://github.com/JenniferOji/GalwayPlanner/assets/127999049/6f96f36b-f02d-436f-8bf3-cf2293684e2d)
 
-- when the page is opened, it gets the data stored in the questions page 
+- when the page is opened, it gets the data from myStatus(2,3,4,5) stored in the questions page 
 ![image](https://github.com/JenniferOji/GalwayPlanner/assets/127999049/0fa4b52b-d5e0-430f-a48d-df280a12b8d3)
 
 ![image](https://github.com/JenniferOji/GalwayPlanner/assets/127999049/e902f9f1-230f-4930-8bd7-7be9e7c9a392)
