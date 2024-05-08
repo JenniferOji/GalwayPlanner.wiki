@@ -11,5 +11,6 @@
 
 ## Itinerary.ts 
 - when the create itinerary button is clicked at the bottom of the page it saves the stored values of the radio buttons (myStatus(2,3,4,5))
+
 ![image](https://github.com/JenniferOji/GalwayPlanner/assets/127999049/f894b268-142a-4219-9c50-1ffa1ba99816)
 
