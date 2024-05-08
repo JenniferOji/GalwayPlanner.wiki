@@ -1,5 +1,3 @@
-# Home
-
 ## Output screen 
 ![image](https://github.com/JenniferOji/GalwayPlanner/assets/127999049/092de6a4-c0c4-4202-976c-b70b3166221f)
 
